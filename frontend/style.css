@@ -188,7 +188,7 @@
     .role-icon {
       flex: 0 0 auto;
       width: 40px;
-      height: 40px;
+      height: 40px; 
       display: grid;
       place-items: center;
       border-radius: 12px;
@@ -197,7 +197,7 @@
     .tint-sage { background: var(--sage-100); color: var(--sage-800); }
     .tint-brown { background: var(--brown-100); color: var(--brown-700); }
     .tint-olive { background: #ECEAD8; color: #5C5A33; }
-    .role h2 { font-size: 0.95rem; font-weight: 700; margin: 0 0 0.25rem; color: var(--ink); }
+    .role h2 { font-size: 0.95rem; font-weight: 600; margin: 0 0 0.25rem; color: var(--ink); }
     .role p { font-size: 0.85rem; line-height: 1.55; color: var(--muted); margin: 0; }
     @media (max-width: 767.98px) {
       .roles { grid-template-columns: 1fr; }
@@ -366,7 +366,7 @@
     .window-tag {
       position: absolute;
       z-index: 3;
-      left: -14px;
+      left: -15px;
       bottom: 34px;
       background: var(--brown-900);
       color: var(--cream);
@@ -378,7 +378,7 @@
       border-radius: 999px;
       box-shadow: 0 12px 24px -12px rgba(62, 46, 34, 0.7);
     }
-    .window-tag i { color: var(--sage-300); margin-right: 0.35rem font-weight: 700; }
+    .window-tag i { color: var(--sage-300); margin-right: 0.35rem; font-weight: 700; }
     @media (max-width: 991.98px) { .window { margin: 1.6rem auto 0; } }
 
     /* ---------- Info panel ---------- */
@@ -424,7 +424,7 @@
       padding: 1.3rem 1.6rem;
       border-top: 1px solid var(--line);
       background: var(--cream);
-      display: flex; flex-wrap: wrap; gap: 0.7rem;
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
     }
 
     /* ---------- Buttons ---------- */
@@ -446,7 +446,7 @@
     .site-footer a { color: #E9DECD; text-decoration: none; border-bottom: 1px solid rgba(233, 222, 205, .35); }
     .site-footer a:hover { color: #fff; border-bottom-color: #fff; }
 
-    # Landlord homepage
+    # LANDLORD HOMEPAGE
      :root {
       --cream: #7a5203;
       --paper: #FFFDF8;
